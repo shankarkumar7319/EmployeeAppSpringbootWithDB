@@ -1,0 +1,1 @@
+"# EmployeeApp" Employee Management System built using Spring Boot and Java. It allows users to enter employee details like ID, name, department, title, gender, address, DOB, and salary through an HTML form. The data is processed by the backend and stored in a database, demonstrating basic CRUD operations and frontend-backend integration. 
